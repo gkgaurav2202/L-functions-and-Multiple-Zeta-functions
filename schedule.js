@@ -46,7 +46,7 @@
         talk('Masanobu Kaneko', 'From Poly-Bernoulli Numbers to Zeta Functions'),
         talk('Masatoshi Suzuki', 'On detecting zeros of Dirichlet L-functions from the Riemann zeta-function'),
         tea(),
-        talk('Deep Thakur', 'On a series related to the M\"obius function'),
+        talk('Deep Thakur', 'Lower Bounds for Moments of L-functions'),
         lunch(),
         talk('Biplab Paul', 'Sum of Hecke eigenvalues of Siegel modular forms over integer values of quadratic forms'),
         tea(),
