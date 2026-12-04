@@ -60,7 +60,7 @@
       start: '10:00',
       items: [
         talk('Kohji Matsumoto', 'On the distribution of the zeros of the Euler double zeta-function $\zeta_2(s,s)$'),
-        talk('Simon Rutard', 'Title to be announced'),
+        talk('Simon Rutard', 'Trivial zeros of multiple zeta functions of type A'),
         tea(),
         talk('Suhita Hazra', 'Non-vanishing and Holomorphy of a family of L-functions'),
         lunch(),
