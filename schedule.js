@@ -64,7 +64,7 @@
         tea(),
         talk('Suhita Hazra', 'Non-vanishing and Holomorphy of a family of L-functions'),
         lunch(),
-        talk('Sunil Naik', 'Title to be announced'),
+        talk('Sunil Naik', 'On the least common multiple of values of polynomials'),
         tea(),
         talk('Yuta Suzuki', 'Almost primes with square digital reverses'),
         talk('Herbert Gangl', 'Title to be announced'),
