@@ -50,7 +50,7 @@
         lunch(),
         talk('Biplab Paul', 'Sum of Hecke eigenvalues of Siegel modular forms over integer values of quadratic forms'),
         tea(),
-        talk('Preeti Goyat', 'Title to be announced'),
+        talk('Preeti Goyat', 'Irrationality of zeros of polygamma functions'),
         talk('Yuichiro Toma', 'On the logarithmic derivatives of Dirichlet $L$-functions in special families'),
         eveningtea()
       ]
