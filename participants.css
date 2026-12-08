@@ -1,0 +1,15 @@
+
+/* Participants page: a numbered list in columns */
+.people { list-style: decimal; margin: 0; padding: 0 0 0 2.4rem; columns: 2; column-gap: 3rem; }
+.people li { break-inside: avoid; margin: 0 0 1rem; padding-left: .3rem; }
+.people li b { display: block; font-weight: 600; color: var(--indigo); font-size: 1.1rem; line-height: 1.25; overflow-wrap: break-word; }
+.people li span { display: block; margin-top: .15rem; font-size: .98rem; font-style: italic; color: var(--muted); line-height: 1.3; overflow-wrap: break-word; }
+.people li::marker { color: var(--muted); font-size: .9rem; }
+.people:empty { display: none; }
+.empty-note { margin: 0; padding: 1.4rem 1.6rem; background: var(--white); border-left: 5px solid var(--saffron); font-style: italic; color: var(--muted); }
+@media (max-width: 700px) { .people { columns: 1; padding-left: 1.6rem; } }
+
+/* keep the footer at the bottom of the window on short pages */
+body { min-height: 100vh; display: flex; flex-direction: column; }
+body > main { flex: 1 0 auto; }
+body > footer { flex: none; }
