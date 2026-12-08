@@ -67,7 +67,7 @@
         talk('Sunil Naik', 'On the least common multiple of values of polynomials'),
         tea(),
         talk('Yuta Suzuki', 'Almost primes with square digital reverses'),
-        talk('Herbert Gangl', 'Numerical computation of weight three regulators of number fields(joint work with Paul Gunnells and Dan Yasaki)'),
+        talk('Herbert Gangl', 'Numerical computation of weight three regulators of number fields'),
         closing(),
         eveningtea()
       ]
