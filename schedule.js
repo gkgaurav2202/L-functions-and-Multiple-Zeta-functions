@@ -26,10 +26,11 @@
   var days = [
     {
       title: 'Day 1, 15 December',
-      start: '11:30',
+      start: '10:30',
       items: [
        event('Registration and tea', 30, 'main'),
        event('Inauguration and welcome', 10, 'main'),
+       talk('Dinakar Ramakrishnan", "Title to be announced'),
         talk('Ramachandran Balasubramanian', 'Title to be announced'),
         lunch(),
         talk('Maki Nakasuji', 'Duality for Shifted Multi-Indexed Poly-Bernoulli Numbers'),
