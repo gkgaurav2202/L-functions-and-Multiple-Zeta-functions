@@ -30,8 +30,8 @@
       items: [
        event('Registration and tea', 30, 'main'),
        event('Inauguration and welcome', 10, 'main'),
-        talk('Dinakar Ramakrishnan', 'Title to be announced'),
         talk('Ramachandran Balasubramanian', 'Title to be announced'),
+        talk('Dinakar Ramakrishnan', 'Non-vanishing of twists of modular L-functions through examples'),
         lunch(),
         talk('Maki Nakasuji', 'Duality for Shifted Multi-Indexed Poly-Bernoulli Numbers'),
         tea(),
