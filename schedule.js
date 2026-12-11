@@ -30,7 +30,7 @@
       items: [
        event('Registration and tea', 30, 'main'),
        event('Inauguration and welcome', 10, 'main'),
-       talk('Dinakar Ramakrishnan", "Title to be announced'),
+        talk('Dinakar Ramakrishnan', 'Title to be announced'),
         talk('Ramachandran Balasubramanian', 'Title to be announced'),
         lunch(),
         talk('Maki Nakasuji', 'Duality for Shifted Multi-Indexed Poly-Bernoulli Numbers'),
