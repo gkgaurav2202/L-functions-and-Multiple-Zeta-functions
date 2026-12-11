@@ -26,7 +26,7 @@
   var days = [
     {
       title: 'Day 1, 15 December',
-      start: '10:30',
+      start: '10:45',
       items: [
        event('Registration and tea', 30, 'main'),
        event('Inauguration and welcome', 10, 'main'),
