@@ -32,9 +32,9 @@
        event('Inauguration and welcome', 10, 'main'),
         talk('Dinakar Ramakrishnan', 'Non-vanishing of twists of modular L-functions through examples'),
         lunch(),
-        talk('Preeti Goyat', 'Irrationality of zeros of polygamma functions'),
         talk('Maki Nakasuji', 'Duality for Shifted Multi-Indexed Poly-Bernoulli Numbers'),
         tea(),
+        talk('Preeti Goyat', 'Irrationality of zeros of polygamma functions'),
         talk('Koji Tasaka', 'Unified multiple L-functions and their values at integer points'),
         eveningtea()
       ]
