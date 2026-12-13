@@ -58,7 +58,7 @@
       title: 'Day 3, 17 December',
       start: '10:00',
       items: [
-        talk('Kohji Matsumoto', 'On the distribution of the zeros of the Euler double zeta-function $\zeta_2(s,s)$'),
+        talk('Kohji Matsumoto', 'On the distribution of the zeros of the Euler double zeta-function $/zeta_2(s,s)$'),
         talk('Simon Rutard', 'Trivial zeros of multiple zeta functions of type A'),
         tea(),
         talk('Gaurav Kumar', 'Title to be announced'),
