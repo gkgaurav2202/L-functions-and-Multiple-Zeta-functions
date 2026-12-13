@@ -30,12 +30,10 @@
       items: [
        event('Registration and tea', 30, 'main'),
        event('Inauguration and welcome', 10, 'main'),
-        talk('Ramachandran Balasubramanian', 'Title to be announced'),
         talk('Dinakar Ramakrishnan', 'Non-vanishing of twists of modular L-functions through examples'),
         lunch(),
         talk('Maki Nakasuji', 'Duality for Shifted Multi-Indexed Poly-Bernoulli Numbers'),
         tea(),
-        talk('Gaurav Kumar', 'Title to be announced'),
         talk('Koji Tasaka', 'Unified multiple L-functions and their values at integer points'),
         eveningtea()
       ]
@@ -63,7 +61,7 @@
         talk('Kohji Matsumoto', 'On the distribution of the zeros of the Euler double zeta-function $\zeta_2(s,s)$'),
         talk('Simon Rutard', 'Trivial zeros of multiple zeta functions of type A'),
         tea(),
-        talk('Suhita Hazra', 'Non-vanishing and Holomorphy of a family of L-functions'),
+        talk('Gaurav Kumar', 'Title to be announced'),
         lunch(),
         talk('Sunil Naik', 'On the least common multiple of values of polynomials'),
         tea(),
